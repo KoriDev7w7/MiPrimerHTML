@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Mi primera web</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+         }
+    </style>
+</head>
+<body>
+    <table style="width: 500px;">
+        <thead>
+             <tr>
+            <th> Prodcuto</th>
+            <th> Precio</th>
+        </tr>
+
+        </thead>
+        <tbody>
+                    <tr>
+            <td>CocaCola</td>
+            <td>$24</td>
+        </tr>
+        <tr>
+            <td>Pepsi</td>
+            <td>$18</td>
+        </tr>
+       <tr>
+            <td>Sabritas</td>
+            <td>$25</td>
+        </tr>
+        </tbody>
+        <tfood>
+            <td></td>
+            <td>Total: $50</td>
+        </tfood>
+    </table>
+
+
+    <!-- ul es lista no ordenada-->
+    <ul>
+        <li>Elemento 1</li>
+        <li>Elemento 2</li>
+        <li>Elemento 3</li>
+        <li>Elemento 4</li>
+
+    </ul>
+    <!-- ol es lista ordenada-->
+    <ol>
+        <li value="50">Elemento 1</li>
+        <li>Elemento 2</li>
+        <li>Elemento 3</li>
+        <li>Elemento 4</li>
+        <li>
+            <ol>
+                <li style="list-style-type: lower-alpha;">Sub elemento 1</li>
+                <li style="list-style-type: lower-alpha;">Sub elemento 2</li>
+                <li style="list-style-type: lower-alpha;">Sub elemento 3</li>
+            </ol>
+        </li>
+
+    </ol>
+
+
+
+    <form action="/formulario" method="post">
+        <label for="nombre">Nombre</label>
+        <input value="chanchito" type="text" id="nombre" name="" placeholder="Juan Bodoque..." />
+        <br>
+        <label for="apellido">Apellido</label>
+        <input value="feliz" type="text" id="apellido" name="" placeholder="Garcia..." />
+        <br>
+        <label for="comentario">Comentario</label><br>
+        <textarea cols="50" rows="10" id="comentario" placeholder="Ingrese comentario" name="comentario">Este es un valor por defecto</textarea>
+        <br>
+        <button type="button"><img src="img/banner.jpg" width="100"> tipo boton</button>
+        <button type="submit">Tipo submit</button>
+        <button type="reset">Tipo reset</button>
+    </form>
+    <h1>Mi primer heading</h1>
+    <h2>Mi segundo heading</h2>
+    <h3>Mi tercer heading</h3>
+    <h4>Mi cuarto heading</h4>
+    <h5>Mi quinto heading</h5>
+    <h6>Cara de pitaya</h6>
+    <p>Las cosas sonn como deberian de ser</p>
+    <p>El cambio es bueno</p>
+    <hr>
+    <h2>Juan es feliz</h2>
+    <p>Los juanes serian felices si fueran libres
+         <br>como <span style="color:blue">todos</span> deberian de ser
+    </p>
+    <!-- esto es un comentario, no sale en la web -->
+    <a target="_blank" href="https://www.youtube.com">Ir a Youtube</a>
+    <br>
+    <img src="img/banner.jpg" width="400" />
+
+</body>
+</html>
